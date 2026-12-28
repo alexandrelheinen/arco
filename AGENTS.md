@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This file provides guidance to AI coding agents (Antigravity, Gemini, Claude, Cursor, and other agents) when working with code in this repository.
+This file provides guidance to AI coding agents (Codex, Grok Build, and other agents) when working with code in this repository.
 
 @.guidelines/workflow/sdd.md
 @.guidelines/workflow/integration.md
@@ -9,11 +9,12 @@ This file provides guidance to AI coding agents (Antigravity, Gemini, Claude, Cu
 @.guidelines/style/naming.md
 @.guidelines/languages/py.md
 @.guidelines/languages/rs.md
+@.guidelines/skills/AGENTS.md
 
 Read these when the task touches a control loop, a planner, or numerical code, rather than every session:
 
-- [.guidelines/style/defensive.md](.guidelines/style/defensive.md) — contracts, assertions, bounded resources, numerical rules
-- [.guidelines/workflow/criticality.md](.guidelines/workflow/criticality.md) — how much rigor a module earns, and how a deviation is recorded
+- [.guidelines/style/defensive.md](.guidelines/style/defensive.md) - contracts, assertions, bounded resources, numerical rules
+- [.guidelines/workflow/criticality.md](.guidelines/workflow/criticality.md) - how much rigor a module earns, and how a deviation is recorded
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) for this project's development lifecycle, engineering standards, and CI gates. For ARCO's own project context, architecture invariants, and coding conventions, read [docs/guidelines.md](docs/guidelines.md). For architecture and layer documentation, read [docs/README.md](docs/README.md).
 
