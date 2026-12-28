@@ -74,9 +74,9 @@ jobs:
           - target: linux-aarch64
             runner: ubuntu-24.04-arm
           - target: macos-x86_64
-            runner: macos-13
+            runner: macos-15-intel
           - target: macos-aarch64
-            runner: macos-14
+            runner: macos-15
           - target: windows-x86_64
             runner: windows-latest
 
@@ -200,9 +200,9 @@ jobs:
           - target: linux-aarch64
             runner: ubuntu-24.04-arm
           - target: macos-x86_64
-            runner: macos-13
+            runner: macos-15-intel
           - target: macos-aarch64
-            runner: macos-14
+            runner: macos-15
           - target: windows-x86_64
             runner: windows-latest
 
